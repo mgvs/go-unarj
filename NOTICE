@@ -1,0 +1,19 @@
+go-unarj — pure-Go ARJ archive reader (decompression only)
+Copyright (c) 2026 Oleksandr Zhabotynskyi
+
+This product includes software developed as a clean-room Go reimplementation
+of the ARJ archive format, with reference to:
+
+  * unarj-rs by Martin Krueger — https://github.com/mkrueger/unarj-rs
+    Licensed under the Apache License, Version 2.0.
+
+  * The ARJ archive format as documented by Robert K. Jung's UNARJ
+    technical reference (decompression algorithm and constant tables).
+
+Licensed under the Apache License, Version 2.0 (the "License"); you may not
+use these files except in compliance with the License. You may obtain a copy
+of the License in the LICENSE file in this directory or at:
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+This package supports extraction only and cannot create ARJ archives.
